@@ -3,14 +3,14 @@
 ## Startup
 
 ### load saved moddata:
-- [ ] insert into selectedMods
+- [x] insert into selectedMods
 - [ ] ensure last update went smooth, otherwise restart
 - [ ] fetch modhome, check version, enable update button if necessary
 
 
 ### fetch list from hive:
-- [ ] wait with parsing util load complete
-- [ ] upload loaded mod when already present
+- [x] wait with parsing util load complete
+- [x] use loaded mod when already present
 - [x] display
 
 
