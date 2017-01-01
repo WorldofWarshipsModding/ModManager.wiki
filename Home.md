@@ -4,7 +4,7 @@
 
 ### load saved moddata:
 - [x] insert into selectedMods
-- [ ] ensure last update went smooth, otherwise restart
+- [ ] ensure last download went smooth, otherwise restart
 - [ ] fetch modhome, check version, enable update button if necessary
 
 
@@ -12,15 +12,16 @@
 - [x] wait with parsing util load complete
 - [x] use loaded mod when already present
 - [x] display
+- [ ] make display fancy
 
 
 ## user events
 
 ### click install:
 - [x] disable the button
-- [ ] add to selected mods (pending)
+- [x] add to selected mods (downloading)
 - [ ] load modhome, retrieve archive and version
-- [ ] remove pending tag, add local version, mark as "save-able"
+- [ ] remove downloadingtag, add local version
 
 ### click update:
 - [ ] disable update button
